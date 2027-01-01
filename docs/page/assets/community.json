@@ -1,7 +1,7 @@
 {
   "owner": "Tobiahalele",
   "repo": "LLaVA-OneVision-2.5",
-  "generated_at": "2026-12-23T22:21:19.014092+00:00",
+  "generated_at": "2027-01-01T00:39:00.185518+00:00",
   "contributors": [
     {
       "login": "Tobiahalele",
@@ -408,6 +408,12 @@
           "week": "2026-12-20",
           "commits": 2,
           "additions": 35,
+          "deletions": 0
+        },
+        {
+          "week": "2026-12-27",
+          "commits": 0,
+          "additions": 0,
           "deletions": 0
         }
       ]
